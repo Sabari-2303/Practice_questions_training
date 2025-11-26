@@ -1,0 +1,21 @@
+import org.junit.runner.RunWith;
+
+import io.cucumber.java.en.Given;
+import io.cucumber.java.en.When;
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+
+
+@RunWith(Cucumber.class)
+@CucumberOptions(features="features",glue= {"stepdefinition"},
+plugin = { "pretty", "html:target/cucumber-reports" },
+monochrome = true)
+public class testrunner {
+	
+
+	
+
+
+
+
+}
