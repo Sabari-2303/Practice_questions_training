@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="tests" name="Suite">
+  <test name="test1">//Test1//t1
+    <classes>
+      <class name="tc1_buyFish"/>//t1//edgeTest//testOne
+    </classes>
+  </test> <!-- Test -->
+   <test name="test2">//Test2//t2
+    <classes>
+      <class name="tc2_buyDog"/>//t2//chromeTest//testTwo
+    </classes>
+  </test> <!-- Test -->
+  <test name="test3">//Test2//t2
+    <classes>
+      <class name="tc3_buyCats"/>//t2//chromeTest//testTwo
+    </classes>
+  </test> <!-- Test -->
+  <test name="reporter_1">//Test2//t2
+    <classes>
+      <class name="reporter_1"/>//t2//chromeTest//testTwo
+    </classes>
+  </test> <!-- Test -->
+   
+  
+</suite> <!-- Suite -->
